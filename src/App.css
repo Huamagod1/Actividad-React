@@ -1,0 +1,86 @@
+/*
+Archivo de estilos generales CSS
+
+*/
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+/* Estilos de Contenedor principal para centrar las tarjetas*/
+.contenedor-tarjetas{
+  display: flex;
+  flex-wrap: wrap; /*Permite que las tarjetas salten a la siguiente linea en movil*/
+  justify-content: center; /* Centra las tarjetas horizontalmente*/
+  padding: 20px;
+}
+
+.tarjeta{
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 15px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3 ease-in-out; /*Animacion al pasar el mouse*/ 
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px); /* Efecto de elevación */
+}
+
+.tarjeta-header {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #6c5ce7; /* Separador morado */
+}
+
+.tarjeta h2 {
+  color: #333;
+  font-size: 1.5em;
+  margin: 5px 0;
+}
+
+.tarjeta p {
+  color: #555;
+  margin: 8px 0;
+  font-size: 1em;
+}
+
+.tarjeta-profesion {
+  color: #6c5ce7; /* Color morado para la profesión */
+  font-weight: bold;
+  font-style: italic;
+  margin-top: -5px;
+}
+
+/* Estilos para la imagen de perfil (Bonus) */
+.tarjeta-imagen {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%; /* Circular */
+  object-fit: cover;
+  margin: 0 auto 10px auto;
+  border: 3px solid #a29bfe; /* Borde suave */
+}
+
+/* Estilo para el contenedor principal de la aplicación */
+.app-container {
+  padding-top: 50px;
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #6c5ce7;
+  margin-bottom: 10px;
+}
+
+.app-container p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
